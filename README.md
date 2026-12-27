@@ -5,7 +5,7 @@ A multi-page, responsive institutional leadership website created using standalo
 - **Demo Profile:** Dr. A. P. Sharma, Principal & Professor of Engineering
 - **Demo Institution:** Horizon Institute of Technology, Pune
 - **Technology Stack:** Pure HTML5, CSS3, Vanilla JavaScript (zero frameworks or build tools)
-- **Footer Credit:** [Designed by Incubation Center, DYPCOEI](https://dypcoeiincubationcentre.com/it)
+- **Footer Credit:** [Designed by Incubation Center, DYPCOEI](https://dypcoeiincubationcentre.com/)
 
 > **Note:** All profile details, institutional metrics, announcements, addresses, emails, phone numbers, and map pins in this project are fictional demonstration data.
 
